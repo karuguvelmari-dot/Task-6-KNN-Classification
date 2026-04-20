@@ -1,0 +1,19 @@
+# Task 6 - KNN Classification
+
+## Objective
+Implement K-Nearest Neighbors classification.
+
+## Steps Done
+- Normalized features
+- Trained KNN model
+- Tested different K values
+- Calculated accuracy
+- Generated confusion matrix
+
+## Tools Used
+- Python
+- Scikit-learn
+- Google Colab
+
+## Dataset
+Iris Dataset
